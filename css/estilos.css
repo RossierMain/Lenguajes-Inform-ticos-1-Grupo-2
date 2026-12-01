@@ -424,6 +424,13 @@ footer p {
         font-size: 2rem;
     }
 }
+
+@media (max-width: 767.98px) {
+    .tarjeta img {
+        height: auto;
+        object-fit: contain;
+    }
+}
 /* ===== CONTACTO: SECCIÓN PRINCIPAL ===== */
 
 .contacto {
@@ -695,6 +702,10 @@ body {
     border-color: var(--color-secundario);
     color: var(--color-texto);
     transform: translateY(-3px);
+}
+
+#btn-buscar.btn-primary:hover {
+    transform: none;
 }
 
 /* NAVEGACIÓN BOOTSTRAP */
