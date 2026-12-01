@@ -32,32 +32,52 @@ const contenido = document.getElementById("masHistoria");
 
 if (boton && contenido) {
 boton.addEventListener("click", function() {
-
-    if (contenido.style.display === "none") {
-        contenido.style.display = "block";
-        boton.textContent = "Ver menos";
-    } else {
-        contenido.style.display = "none";
-        boton.textContent = "Ver más";
-    }
-
+    const mostrar = contenido.style.display === "none";
+    contenido.style.display = mostrar ? "block" : "none";
+    boton.textContent = mostrar ? "Ver menos" : "Ver más";
+    boton.setAttribute("aria-expanded", String(mostrar));
 });
 }
-/* MODO OSCURO */
+/* MODO CLARO */
 
-const botonModo = document.getElementById("modoOscuro");
+const claveModo = "gravity-falls-modo";
+const switchModo = document.getElementById("flexSwitchCheckDefault");
+let modoClaro = false;
 
-if (botonModo) {
-botonModo.addEventListener("click", function() {
-    document.body.classList.toggle("modo-oscuro");
+try {
+    modoClaro = localStorage.getItem(claveModo) === "claro";
+} catch (error) {
+    console.error("No se pudo recuperar el modo de color guardado.", error);
+}
 
-    if (document.body.classList.contains("modo-oscuro")) {
-        botonModo.textContent = "Modo claro";
-    } else {
-        botonModo.textContent = "Modo oscuro";
+function aplicarModoClaro(activar) {
+    document.body.classList.toggle("modo-claro", activar);
+
+    if (switchModo) {
+        switchModo.checked = activar;
+    }
+}
+
+aplicarModoClaro(modoClaro);
+
+if (switchModo) {
+    switchModo.addEventListener("change", function() {
+        aplicarModoClaro(switchModo.checked);
+
+        try {
+            localStorage.setItem(claveModo, switchModo.checked ? "claro" : "oscuro");
+        } catch (error) {
+            console.error("No se pudo guardar el modo de color.", error);
+            alert("El tema cambió, pero no se pudo guardar la preferencia en este navegador.");
+        }
+    });
+}
+
+window.addEventListener("storage", function(evento) {
+    if (evento.key === claveModo) {
+        aplicarModoClaro(evento.newValue === "claro");
     }
 });
-}
 
 
 /* PAGINAS DE LIBRO */

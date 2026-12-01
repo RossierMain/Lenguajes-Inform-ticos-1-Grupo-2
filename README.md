@@ -1,8 +1,6 @@
 # 🌲 Página Oficial de Gravity Falls
 
-Sitio web institucional y turístico de la ciudad de Springfield (inspirado en *Los Simpson*), desarrollado para el Segundo Parcial de **Lenguajes Informáticos I**. 
-
-La página web cuenta con 5 páginas navegables `index`,`lugares`,`ciudad`,`contactos` y `misterios`. Usando bootstrap incluimos carrousels y badgets. Con js incluimos el buscador de opiniones, modo oscuro y acordeon.
+Sitio Web de Gravity Falls que cuenta con 5 páginas navegables `index`,`lugares`,`ciudad`,`contactos` y `misterios`. Usando bootstrap implementamos carrousels, switches, menu hamburguesa y badgets. Con js incluimos el buscador de opiniones, modo oscuro y acordeon. Agregamos un framework de js para poder mostrar un visor de libro navegable en la página de misterios.
 
 ## 👥 Datos del Equipo y Cursada
 
@@ -14,7 +12,7 @@ La página web cuenta con 5 páginas navegables `index`,`lugares`,`ciudad`,`cont
 
 ### Integrantes del Grupo
 
-| Nombre y Apellido | DNI |
+| Nombre y Apellido |
 | :--- | :--- |
 | **Ortiz Valentín **
 | **Chiaramonte Valentino **
@@ -27,6 +25,7 @@ La página web cuenta con 5 páginas navegables `index`,`lugares`,`ciudad`,`cont
 - **HTML5:**
 - **CSS3:**
 - **Bootstrap 5.3.3:**
+- **Framework js para el libro page-flip:**
 
 
 ## 📂 Estructura del Proyecto
@@ -35,12 +34,12 @@ La página web cuenta con 5 páginas navegables `index`,`lugares`,`ciudad`,`cont
 ├── css/
 │   └── estilos.css          # Hoja de estilos global
 ├── js/
-│   └── main.js              # Logica para buscador, acordeon y modo oscuro
+│   └── script.js              # Logica para buscador, acordeon y modo oscuro
 ├── img/                     # imagenes usadas en el proyecto
 ├── index.html               # Página principal
 ├── contacto.html            # Oficina de Turismo
 ├── ciudad.html              # Historia y datos importantes
 ├── lugares.html             # Atractivos turísticos y eventos culturales
-├── misterios.html           # Deberas entrar a descubrirlo tu mismo
+├── misterios.html           # Un libro guía de los misterios de Gravity Falls
 └── README.md                # Documentación del proyecto
 ```
