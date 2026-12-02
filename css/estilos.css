@@ -46,6 +46,7 @@ h1{
 h2{
     color:var(--color-acento);
     font-size: 2rem;
+    margin-bottom:25px;
 }
 h3{
     color:var(--color-acento);
@@ -182,10 +183,6 @@ section {
 
 section p {
     margin-bottom: 12px;
-}
-
-.intro {
-    margin-bottom: 25px;
 }
 
 /* TARJETAS DE IDENTIDAD */
@@ -454,7 +451,7 @@ footer p {
 
 .intro {
     max-width: 850px;
-    margin: auto;
+    margin: 25px;
     font-size: 18px;
     color: var(--color-texto-secundario);
     line-height: 1.8;
